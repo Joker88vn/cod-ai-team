@@ -1,7 +1,7 @@
 # Bảng việc cần làm
 
 > Anh Đạo sửa file này (hoặc nhắn em "thêm việc ..."). Mỗi sáng Chánh văn phòng đọc file này để viết bản tin.
-> Cập nhật lần cuối: 2026-11-30
+> Cập nhật lần cuối: 2026-12-03
 
 ## 🔥 Đang làm
 | Việc | Dự án | Người làm | Hạn chót | Ghi chú |
@@ -11,10 +11,15 @@
 ## ⏳ Đang chờ
 | Việc | Dự án | Người làm | Hạn chót | Ghi chú |
 |---|---|---|---|---|
-| | | | | |
+| Video Bến Xuân — B1. Gửi file (master/stems, lời .txt, ảnh nếu có) | COD Rock Ballad | anh Đạo | chưa có | Chặn mọi bước sau. Kế hoạch: `ke-hoach/ben-xuan.md` |
+| Video Bến Xuân — B2. Kịch bản hình + prompt ảnh/clip Flow | COD Rock Ballad | Trưởng phòng | chưa có | Sau B1 |
+| Video Bến Xuân — B3. Căn thời gian lời khớp giọng | COD Rock Ballad | Lập trình viên | chưa có | Sau B1 |
+| Video Bến Xuân — B4. Dựng video bài hát + bản karaoke | COD Rock Ballad | Lập trình viên | chưa có | Sau B2, B3 |
+| Video Bến Xuân — B5. Soát video, lời, bản quyền | COD Rock Ballad | Kiểm duyệt | chưa có | Sau B4 |
+| Video Bến Xuân — B6. Tiêu đề/mô tả/tag/thumbnail, chờ duyệt đăng | COD Rock Ballad | Trưởng phòng | chưa có | Sau B5; đăng chỉ khi anh Đạo OK |
 
 ## ❓ Chờ anh Đạo quyết định
-- 
+- Bến Xuân: làm cả bản bài hát + karaoke, hay chỉ một bản? Hình ảnh anh tự làm trong Flow hay em chuẩn bị prompt? Hạn đăng?
 
 ## ✅ Đã xong (giữ 7 ngày gần nhất)
 - 
